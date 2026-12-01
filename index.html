@@ -243,7 +243,7 @@ footer{margin-top:40px;padding:24px 0 88px;color:var(--muted);font-size:14px;bor
       <button type="button" data-s="N" aria-pressed="true">उत्तर भारतीय</button>
       <button type="button" data-s="S" aria-pressed="false">दक्षिण भारतीय</button>
       <button type="button" class="copy" id="prbtn" style="margin-left:auto">🖨️ प्रिंट / PDF</button>
-      <a class="copy" id="wak" style="border-color:var(--ok);color:var(--ok)" target="_blank" rel="noopener" href="https://wa.me/919162172749">📲 इस कुंडली पर परामर्श लें</a>
+      <a class="copy" id="wak" style="border-color:var(--ok);color:var(--ok)" target="_blank" rel="noopener" href="https://wa.me/919162172649">📲 इस कुंडली पर परामर्श लें</a>
     </div>
     <div class="charts">
       <figure><div id="c1"></div><figcaption>लग्न कुंडली (D1)</figcaption></figure>
@@ -650,7 +650,7 @@ function run(){
     $('meta').textContent=dp[2]+'-'+dp[1]+'-'+dp[0]+' · '+$('tm').value+' · अक्षांश '+lat+', देशांतर '+lon+' · अयनांश '+dm(P.ay);
     $('sum').innerHTML='<div><small>लग्न</small><b>'+RASHI[lagSign]+' '+dm(asc%30)+'</b></div><div><small>चंद्र राशि</small><b>'+RASHI[moonSign]+'</b></div><div><small>जन्म नक्षत्र</small><b>'+NAK[nk]+' · पद '+pada+'</b></div><div><small>सूर्य राशि</small><b>'+RASHI[Math.floor(pl[0].lon/30)]+'</b></div><div><small>नाम अक्षर</small><b>'+NA[nk][pada-1]+'</b></div>';
     var waMsg='Namaste Dr. Anand Bhardwaj ji, mujhe is Kundli par paramarsh chahiye:\nNaam: '+(nmVal||'Kundli')+'\nDOB: '+dp[2]+'-'+dp[1]+'-'+dp[0]+' '+$('tm').value+'\nLagna: '+RASHI[lagSign]+'\nRashi: '+RASHI[moonSign]+'\nNakshatra: '+NAK[nk]+' (Pad '+pada+')';
-    $('wak').href='https://wa.me/919162172749?text='+encodeURIComponent(waMsg);
+    $('wak').href='https://wa.me/919162172649?text='+encodeURIComponent(waMsg);
     last={l1:lagSign,p1:pl.map(function(p){return{a:p.a,sign:Math.floor(p.lon/30)+1}}),l9:Math.floor(asc*9/30)%12,p9:pl.map(function(p){return{a:p.a,sign:(Math.floor(p.lon*9/30)%12)+1}})};
     renderCharts();
     var t=th(['ग्रह','राशि · अंश','नक्षत्र · पद','नक्षत्र स्वामी / उप स्वामी','भाव','शासक','घर का स्वामी','संबंध','गरिमा','गति']);
